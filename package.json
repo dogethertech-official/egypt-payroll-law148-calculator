@@ -1,0 +1,39 @@
+{
+  "name": "@dogethertech/egypt-payroll-law148-calculator",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT library for Egypt Social Insurance (Law 148/2019), Payroll Income Tax (Law 91/2005 & Law 7/2024), and Labor Law 12/2003 overtime calculations by DoGether Tech.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "egypt",
+    "payroll",
+    "hr",
+    "social-insurance",
+    "law-148-2019",
+    "egypt-tax",
+    "law-7-2024",
+    "labor-law-12-2003",
+    "nosi",
+    "dogethertech"
+  ],
+  "author": "DoGether Tech <info@dogethertech.com> (https://dogethertech.com)",
+  "license": "MIT",
+  "homepage": "https://dogethertech.com/hr-payroll-software#egypt-payroll-tax-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dogethertech-official/egypt-payroll-law148-calculator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dogethertech-official/egypt-payroll-law148-calculator/issues"
+  }
+}

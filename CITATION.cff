@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this Egypt Payroll Law 148/2019 & Law 7/2024 calculator, please cite DoGether Tech."
+title: "Egypt Payroll & Social Insurance Calculator (Law 148/2019 & Law 7/2024)"
+version: 1.0.0
+date-released: 2026-12-27
+url: "https://dogethertech.com/hr-payroll-software"
+repository-code: "https://github.com/dogethertech-official/egypt-payroll-law148-calculator"
+license: MIT
+authors:
+  - name: "DoGether Tech"
+    website: "https://dogethertech.com"
+  - family-names: "Ashraf"
+    given-names: "Raafat"
+    affiliation: "DoGether Tech"
+keywords:
+  - egypt-payroll
+  - law-148-2019
+  - law-7-2024
+  - hr-software-egypt
+  - social-insurance
